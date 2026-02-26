@@ -1,0 +1,158 @@
+/* NAVBAR CONTAINER */
+.navbar{
+  height:78px;
+  background:white;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 70px;
+  border-bottom:1px solid #e5e7eb;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  font-family: "Inter", sans-serif;
+}
+
+
+/* LOGO */
+.logo img{
+  height:50px;
+  object-fit:contain;
+  cursor:pointer;
+}
+
+
+/* CENTER LINKS */
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:48px;
+  margin:0;
+  padding:0;
+}
+
+.nav-links li{
+  font-size:18px;
+  font-weight:500;
+  color:#111827;
+  cursor:pointer;
+  transition:color .2s ease;
+}
+
+.nav-links li:hover{
+  color:#2563eb;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:inherit;
+}
+
+
+/* RIGHT SIDE */
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+
+/* SIGNUP BUTTON */
+.signup{
+  background:#2563eb;
+  color:white;
+  padding:10px 20px;
+  border-radius:28px;
+  font-size:15px;
+  font-weight:600;
+  text-decoration:none;
+  transition:.2s;
+}
+
+.signup:hover{
+  background:#1e40af;
+}
+
+
+/* SIGNIN TEXT */
+.signin{
+  font-size:16px;
+  font-weight:500;
+  text-decoration:none;
+  color:#111827;
+  transition:.2s;
+}
+
+.signin:hover{
+  color:#2563eb;
+}
+
+
+/* PROFILE WRAPPER */
+.profile-box{
+  position:relative;
+}
+
+
+/* PROFILE ICON */
+.profile-icon{
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:#2563eb;
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:600;
+  font-size:18px;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.profile-icon:hover{
+  transform:scale(1.06);
+}
+
+
+/* DROPDOWN */
+.dropdown{
+  position:absolute;
+  right:0;
+  top:60px;
+  width:180px;
+  background:white;
+  border-radius:16px;
+  box-shadow:0 25px 60px rgba(0,0,0,0.12);
+  overflow:hidden;
+  animation:drop .2s ease;
+}
+
+.dropdown div{
+  padding:14px 18px;
+  font-size:15px;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.dropdown div:hover{
+  background:#f3f4f6;
+}
+
+
+/* ANIMATION */
+@keyframes drop{
+  from{
+    opacity:0;
+    transform:translateY(-10px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.nav-links a.active{
+  color:#2563eb;
+  font-weight:600;
+}

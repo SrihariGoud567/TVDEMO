@@ -1,0 +1,139 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#e6edf5,#d3dbe5);
+}
+
+/* MAIN CONTAINER */
+.register-container{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px 20px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  width:100%;
+  max-width:480px;
+  padding:45px 40px;
+  border-radius:20px;
+  box-shadow:0 25px 60px rgba(0,0,0,0.12);
+  transition:0.3s;
+}
+
+/* TITLE */
+h2{
+  margin:0 0 10px 0;
+  font-size:24px;
+}
+
+.login-link{
+  margin-bottom:30px;
+  font-size:14px;
+  color:#666;
+}
+
+.login-link a{
+  color:#6c63ff;
+  font-weight:600;
+  text-decoration:none;
+}
+
+/* FORM LAYOUT */
+form{
+  display:flex;
+  flex-direction:column;
+  gap:18px;   /* 👈 PERFECT SPACING BETWEEN FIELDS */
+}
+
+/* TWO COLUMN GRID */
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+/* FULL WIDTH */
+.full{
+  grid-column:1/3;
+}
+
+label{
+  font-size:13px;
+  font-weight:600;
+  color:#333;
+  margin-bottom:6px;
+  display:block;
+}
+
+input{
+  width:100%;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:14px;
+  transition:0.2s;
+}
+
+input:focus{
+  border-color:#7a74ff;
+  box-shadow:0 0 0 3px rgba(122,116,255,0.15);
+  outline:none;
+}
+
+/* PASSWORD FIELD */
+.password-field{
+  position:relative;
+}
+
+.eye{
+  position:absolute;
+  right:14px;
+  top:38px;
+  cursor:pointer;
+  font-size:16px;
+  color:#777;
+}
+
+/* BUTTON */
+.btn{
+  margin-top:10px;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(to right,#4f5af6,#8d43f4);
+  color:white;
+  font-weight:bold;
+  font-size:15px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ERROR */
+.error{
+  color:red;
+  font-size:14px;
+  text-align:center;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+  .full{
+    grid-column:auto;
+  }
+}

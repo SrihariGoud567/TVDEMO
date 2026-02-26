@@ -1,0 +1,160 @@
+body{
+  margin:0;
+}
+
+/* PAGE BACKGROUND */
+.home{
+  padding:60px 20px;
+  text-align:center;
+  background:#f6f8fc;
+  min-height:100vh;     /* keeps full screen height */
+  width:100%;
+  font-family: "Inter", sans-serif;
+  
+}
+
+/* TOP TAG */
+.tag{
+  display:inline-block;
+  background:#e8f0ff;
+  color:#2563eb;
+  padding:8px 18px;
+  border-radius:30px;
+  font-size:18px;
+  font-weight:800;
+  margin-bottom:5px;
+}
+
+/* HEADING */
+.home h1{
+  font-size:65px;
+  font-weight:700;
+  margin-bottom:55px;
+  margin-top: 0;
+  color:#02050a;
+}
+
+
+/* CARD GRID */
+.card-wrapper{
+  display:flex;
+  justify-content:center;
+  gap:32px;
+  flex-wrap:wrap;
+}
+
+
+.course-card{
+  width:355px;
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 8px 20px rgba(0,0,0,0.06);
+  transition: all .3s ease;
+}
+
+.course-card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 25px 60px rgba(37,99,235,0.25);
+}
+
+
+/* IMAGE AREA */
+.image-container{
+  position:relative;
+  height:205px;
+  background:#dbe7cf;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* IMAGE */
+.image-container img{
+  width:104%;
+  height:auto;
+}
+
+
+/* HYBRID BADGE */
+.badge{
+  position:absolute;
+  top:16px;
+  right:16px;
+  background:#2e2f32;
+  color:white;
+  font-size:14px;
+  padding:5px 12px;
+  border-radius:14px;
+}
+
+
+.hours{
+  position:absolute;
+  bottom:-10px;
+  left:10px;
+  background:#2e2f32;
+  color:white;
+  font-size:13px;
+  padding:6px 12px;
+  border-radius:20px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+
+
+/* CONTENT */
+.card-content{
+  padding:24px;
+  text-align:left;
+}
+
+
+/* TITLE */
+.card-content h3{
+  font-size:22px;
+  margin-bottom:10px;
+  color:#111827;
+}
+
+
+/* DESCRIPTION */
+.card-content p{
+  font-size:14.5px;
+  color:#6b7280;
+  line-height:1.6;
+  margin-bottom:18px;
+}
+
+
+/* TRAINER */
+.trainer{
+  font-size:14px;
+  color:#374151;
+  padding-top:15px;
+  border-top:1px solid #eee;
+}
+
+.trainer b{
+  color:#111;
+}
+
+.course-card:hover .card-content h3{
+  color:#2563eb;
+}
+
+.language{
+  position:absolute;
+  bottom:20px;
+  right:20px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  font-size:13px;
+  color:#6b7280;
+}
+
+.card-content{
+  position:relative;
+}
